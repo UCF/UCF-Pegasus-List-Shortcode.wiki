@@ -5,73 +5,123 @@ Filters are the primary means of creating and editing layouts in this plugin.  F
 ## Navigation
 
 ### Layout hooks
-- [`{{my_hook_1}}`](#{{my_hook_1}})
+- [`ucf_pegasus_list_display_default_before`](#ucf_pegasus_list_display_default_before)
+- [`ucf_pegasus_list_display_default_content`](#ucf_pegasus_list_display_default_content)
+- [`ucf_pegasus_list_display_default_after`](#ucf_pegasus_list_display_default_after)
 
 ### Other hooks
-- [`{{my_hook_2}}`](#{{my_hook_2}})
-
-{{Update this list as necessary}}
+- [`ucf_pegasus_list_get_layouts`](#ucf_pegasus_list_get_layouts)
 
 -----
 
-## `{{my_hook_1}}`
+## `ucf_pegasus_list_display_default_before`
 
-{{Explain what this hook does and why a developer would want/need to utilize it.}}
+Returns the "default" layout's opening markup for a Pegasus issue list.
 
 ### Parameters
-- `${{argument_1}}` _{{string/int/obj/array/bool}}_
+- `$markup` _string_
 
-    {{Briefly explain what is stored in this param}}
+    Existing HTML markup passed along by this filter hook
 
-- `${{argument_2}}` _{{string/int/obj/array/bool}}_
+- `$items` _object|array_
 
-    {{Briefly explain what is stored in this param}}
+    One or more feed items representing Pegasus issues
+
+- `$args` _array_
+
+    Arguments passed in to the `[ucf-pegasus-list]` shortcode
 
 ### Return
 
-_{{string/int/obj/array/bool/void}}_: {{Description of what functions using this hook should return}}
+_string_: Opening HTML markup for the issue list
+
+### Example usage
+
+See [[|Layouts#adding-or-editing-an-existing-layout]]
+
+
+## `ucf_pegasus_list_display_default_content`
+
+Returns the "default" layout's inner markup for a Pegasus issue list.
+
+### Parameters
+- `$markup` _string_
+
+    Existing HTML markup passed along by this filter hook
+
+- `$items` _object|array_
+
+    One or more feed items representing Pegasus issues
+
+- `$args` _array_
+
+    Arguments passed in to the `[ucf-pegasus-list]` shortcode
+
+- `$fallback_message` _string_
+
+    A fallback message to display when `$items` is empty
+
+### Return
+
+_string_: Inner HTML markup for the issue list
+
+### Example usage
+
+See [[|Layouts#adding-or-editing-an-existing-layout]]
+
+
+## `ucf_pegasus_list_display_default_after`
+
+Returns the "default" layout's closing markup for a Pegasus issue list.
+
+### Parameters
+- `$markup` _string_
+
+    Existing HTML markup passed along by this filter hook
+
+- `$items` _object|array_
+
+    One or more feed items representing Pegasus issues
+
+- `$args` _array_
+
+    Arguments passed in to the `[ucf-pegasus-list]` shortcode
+
+### Return
+
+_string_: Closing HTML markup for the issue list
+
+### Example usage
+
+See [[|Layouts#adding-or-editing-an-existing-layout]]
+
+-----
+
+
+## `ucf_pegasus_list_get_layouts`
+
+Returns all registered layouts for the `[ucf-pegasus-list]` shortcode.
+
+**If you've defined a custom layout for this shortcode, you should register it with this hook.**
+
+### Parameters
+- `$layouts` _array_
+
+    Associative array of layout slugs (array keys) and their human-friendly names (array values)
+
+### Return
+
+_array_: Modified `$layouts` array
 
 ### Example usage
 
 ```php
-// {{Describe what this filter is doing}}
-function ...( ${{argument_1}}, ${{argument_2}} ) {
-    ...
+// Register the "mylayout" layout
+function register_pegasus_list_layouts( $layouts ) {
+    $layouts['mylayout'] = 'My Layout';
+    return $layouts;
 }
 
-add_filter( '{{my_hook_1}}', '...', 10, 2 );
+add_filter( 'ucf_pegasus_list_get_layouts', 'register_pegasus_list_layouts', 10, 1 );
 ```
 
------
-
-## `{{my_hook_2}}`
-
-{{Explain what this hook does and why a developer would want/need to utilize it.}}
-
-### Parameters
-- `${{argument_1}}` _{{string/int/obj/array/bool}}_
-
-    {{Briefly explain what is stored in this param}}
-
-- `${{argument_2}}` _{{string/int/obj/array/bool}}_
-
-    {{Briefly explain what is stored in this param}}
-
-### Return
-
-_{{string/int/obj/array/bool/void}}_: {{Description of what functions using this hook should return}}
-
-### Example usage
-
-```php
-// {{Describe what this filter is doing}}
-function ...( ${{argument_1}}, ${{argument_2}} ) {
-    ...
-}
-
-add_filter( '{{my_hook_2}}', '...', 10, 2 );
-```
-
------
-
-{{Add hook information as needed for all hooks provided in this plugin}}

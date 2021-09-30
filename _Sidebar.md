@@ -1,18 +1,14 @@
-{{Modify this list as necessary for your wiki!}}
-
 # Overview
 
 [[Home]]
 
 [[Installation]]
 
+[[Shortcode]]
+
 [[Layouts]]
 
-[[Plugin Extensions and Overrides]]
-
 [[Settings]]
-
-[[Shortcodes]]
 
 
 # For Developers

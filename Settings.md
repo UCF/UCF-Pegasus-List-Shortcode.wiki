@@ -1,37 +1,39 @@
 ## Navigation
-- [{{Setting section 1}}](#{{setting-section-1}})
-- [{{Setting section 2}}](#{{setting-section-2}})
+- [General Settings](#{{general-settings}})
+- [Cache Settings](#{{cache-settings}})
 
 -----
 
-## {{Setting section 1}}
+## General Settings
 
-### {{Setting A}}
-**Default**: {{default value}}
+### Pegasus Website URL
+**Default**: https://www.ucf.edu/pegasus/
 
-{{Add field description and anything else that's notable about this setting}}
+The URL to the Pegasus Magazine website.  Generally shouldn't be changed except for development purposes.
 
-### {{Setting B}}
+### Pegasus API URL
 
-**Default**: {{default value}}
+**Default**: https://www.ucf.edu/pegasus/wp-json/wp/v2/
 
-{{Add field description and anything else that's notable about this setting}}
+The URL to the Pegasus Magazine website's JSON API.  Generally shouldn't be changed except for development purposes.
 
------
+### Issue Display Limit (Default)
 
-## {{Setting section 2}}
+**Default**: 5
 
-### {{Setting C}}
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
-### {{Setting D}}
-
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
+The number of issues to display by default when using the [[ucf-pegasus-list] shortcode](Shortcode).
 
 -----
 
-{{Edit available sections and settings under each as necessary!}}
+## Cache Settings
+
+### Cache Issue Feed
+**Default**: `true` (checked)
+
+If checked, retrieved issue feed data will be cached as [[transient data|https://developer.wordpress.org/apis/handbook/transients/]] for the amount of time specified in the "Cache Expiration" setting.  If left unchecked, data will be retrieved fresh on every page load.  We recommend leaving this checked except for debugging purposes.
+
+### Cache Expiration
+
+**Default**: 3
+
+The amount of time, in hours, that issue feeds will be cached before fresh data is retrieved again.
