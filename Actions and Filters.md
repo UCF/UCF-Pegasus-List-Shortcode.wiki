@@ -37,7 +37,7 @@ _string_: Opening HTML markup for the issue list
 
 ### Example usage
 
-See [[|Layouts#adding-or-editing-an-existing-layout]]
+See [instructions on adding or editing existing layouts](./Layouts#adding-or-editing-an-existing-layout)
 
 
 ## `ucf_pegasus_list_display_default_content`
@@ -67,7 +67,7 @@ _string_: Inner HTML markup for the issue list
 
 ### Example usage
 
-See [[|Layouts#adding-or-editing-an-existing-layout]]
+See [instructions on adding or editing existing layouts](./Layouts#adding-or-editing-an-existing-layout)
 
 
 ## `ucf_pegasus_list_display_default_after`
@@ -93,7 +93,7 @@ _string_: Closing HTML markup for the issue list
 
 ### Example usage
 
-See [[|Layouts#adding-or-editing-an-existing-layout]]
+See [instructions on adding or editing existing layouts](./Layouts#adding-or-editing-an-existing-layout)
 
 -----
 
@@ -116,12 +116,11 @@ _array_: Modified `$layouts` array
 ### Example usage
 
 ```php
-// Register the "mylayout" layout
-function register_pegasus_list_layouts( $layouts ) {
+function get_pegasus_list_layouts( $layouts ) {
     $layouts['mylayout'] = 'My Layout';
     return $layouts;
 }
 
-add_filter( 'ucf_pegasus_list_get_layouts', 'register_pegasus_list_layouts', 10, 1 );
+add_filter( 'ucf_pegasus_list_get_layouts', 'get_pegasus_list_layouts', 10, 1 );
 ```
 
