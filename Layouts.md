@@ -18,9 +18,9 @@ All of the layouts listed below are available with this plugin out-of-the-box.  
 The standard display markup for issue lists.  Note that **styling is not provided out-of-the-box**; you should provide your own CSS in your theme.
 
 #### Layout hooks
-- [`ucf_pegasus_list_display_default_before`](./Actions and Filters#ucf_pegasus_list_display_default_before)
-- [`ucf_pegasus_list_display_default_content`](./Actions and Filters#ucf_pegasus_list_display_default_content)
-- [`ucf_pegasus_list_display_default_after`](./Actions and Filters#ucf_pegasus_list_display_default_after)
+- [`ucf_pegasus_list_display_default_before`](./Actions-and-Filters#ucf_pegasus_list_display_default_before)
+- [`ucf_pegasus_list_display_default_content`](./Actions-and-Filters#ucf_pegasus_list_display_default_content)
+- [`ucf_pegasus_list_display_default_after`](./Actions-and-Filters#ucf_pegasus_list_display_default_after)
 
 -----
 
