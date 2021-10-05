@@ -5,9 +5,9 @@ Filters are the primary means of creating and editing layouts in this plugin.  F
 ## Navigation
 
 ### Layout hooks
-- [`ucf_pegasus_list_display_{$layoutslug}_before`](#ucf_pegasus_list_display_{$layoutslug}_before)
-- [`ucf_pegasus_list_display_{$layoutslug}_content`](#ucf_pegasus_list_display_{$layoutslug}_content)
-- [`ucf_pegasus_list_display_{$layoutslug}_after`](#ucf_pegasus_list_display_{$layoutslug}_after)
+- [`ucf_pegasus_list_display_{$layoutslug}_before`](#ucf_pegasus_list_display_layoutslug_before)
+- [`ucf_pegasus_list_display_{$layoutslug}_content`](#ucf_pegasus_list_display_layoutslug_content)
+- [`ucf_pegasus_list_display_{$layoutslug}_after`](#ucf_pegasus_list_display_layoutslug_after)
 
 ### Other hooks
 - [`ucf_pegasus_list_get_layouts`](#ucf_pegasus_list_get_layouts)
