@@ -15,12 +15,15 @@ All of the layouts listed below are available with this plugin out-of-the-box.  
 ### Default
 **Layout slug:** `default`
 
-The standard display markup for issue lists.  Note that **styling is not provided out-of-the-box**; you should provide your own CSS in your theme.
+The standard display markup for issue lists.  Note that **styling for the default layout is not provided out-of-the-box**; you should provide your own CSS in your theme.
 
-#### Layout hooks
-- [`ucf_pegasus_list_display_default_before`](./Actions-and-Filters#ucf_pegasus_list_display_default_before)
-- [`ucf_pegasus_list_display_default_content`](./Actions-and-Filters#ucf_pegasus_list_display_default_content)
-- [`ucf_pegasus_list_display_default_after`](./Actions-and-Filters#ucf_pegasus_list_display_default_after)
+### Modern
+
+**Layout slug:** `modern`
+
+Added in v1.2.0.  Lists the cover stories for each issue in the returned list, styled to match the [UCF News Plugin's](https://github.com/UCF/UCF-News-Plugin) "modern" news layout.
+
+![](img/layout-modern.png)
 
 -----
 
